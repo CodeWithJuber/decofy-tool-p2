@@ -92,7 +92,8 @@ export default function Terms() {
       <h2>Contact</h2>
       <p>
         For questions about these Terms, email{' '}
-        <a href='mailto:legal@example.com'>legal@example.com</a>.
+        <a href='mailto:zaheerkhan01040@gmail.com'>zaheerkhan01040@gmail.com</a>
+        .
       </p>
     </article>
   );

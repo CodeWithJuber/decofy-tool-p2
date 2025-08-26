@@ -14,13 +14,13 @@ export default function Privacy() {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: 'Privacy Policy — Decofy',
-    url: 'https://example.com/privacy',
+    url: 'https://decofy.com/privacy',
     description:
       'Client-side tools with zero server processing of user inputs.',
     isPartOf: {
       '@type': 'WebSite',
       name: 'Decofy',
-      url: 'https://example.com',
+      url: 'https://decofy.com',
     },
   };
 
@@ -80,7 +80,8 @@ export default function Privacy() {
       <h2>Contact</h2>
       <p>
         Questions? Reach us at{' '}
-        <a href='mailto:hello@example.com'>hello@example.com</a>.
+        <a href='mailto:zaheerkhan01040@gmail.com'>zaheerkhan01040@gmail.com</a>
+        .
       </p>
     </article>
   );
