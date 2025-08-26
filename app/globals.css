@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+}
+.dark {
+  --bg: 2 6 23;
+  --fg: 226 232 240;
+}
+html, body {
+  height: 100%;
+}
+body {
+  @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+}
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+textarea, input, button, select {
+  @apply outline-none;
+}
+textarea {
+  @apply w-full min-h-[180px] p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900;
+}
+.card {
+  @apply rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/80 shadow-sm;
+}
+.btn {
+  @apply inline-flex items-center gap-2 rounded-xl px-3 py-2 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm;
+}
+.btn-primary {
+  @apply bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 hover:opacity-90 border-transparent;
+}
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs border border-slate-300 dark:border-slate-700;
+}
+kbd {
+  @apply rounded-md border px-1.5 py-0.5 text-xs border-slate-300 dark:border-slate-700;
+}
+.prose p { @apply my-3; }
+.prose h2 { @apply text-lg font-semibold mt-6 mb-2; }
+.prose ul { @apply list-disc pl-5; }
+.prose li { @apply my-1; }
