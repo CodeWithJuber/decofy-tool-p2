@@ -1,9 +1,0 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/privacy/page": "app/privacy/page.js",
-  "/terms/page": "app/terms/page.js",
-  "/rot/page": "app/rot/page.js",
-  "/url-encode-decode/page": "app/url-encode-decode/page.js",
-  "/base64/page": "app/base64/page.js",
-  "/binary/page": "app/binary/page.js"
-}
